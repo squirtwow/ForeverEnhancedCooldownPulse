@@ -330,8 +330,10 @@ do
     Finish(P)
     -- Early resets too: a cooldown counting that a talent brings back early
     -- (the game hands a zero duration and the watcher stops) pulses then.
-    -- Off by default; never for one only just started, nor one sitting ready.
-    Equal(tostring(ns.Get("pulseResets")), "false", "early resets: off by default")
+    -- On by default (since 29 Nov 2026); never for one only just started,
+    -- nor one sitting ready. Turned off first, to check off too.
+    Equal(tostring(ns.Get("pulseResets")), "true", "early resets: on by default")
+    ns.Set("pulseResets", false)
     local function Reset(after)
         H.zero[5211] = nil
         bash:Hide()

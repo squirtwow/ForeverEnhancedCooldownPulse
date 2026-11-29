@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.14
+
+### Added
+- A warlock's Shadow and Flame procs can pulse.
+
+### Changed
+- Early resets too is now on by default.
+
 ## 1.0.13
 
 ### Fixed

@@ -408,6 +408,10 @@ ns.LOCALES.ruRU = {
         = "Звук проков: вспышки проков могут проигрывать ваш звук вспышки.",
     ["Stormstrike's cooldown matches the game's new 8 seconds."]
         = "Время восстановления Stormstrike теперь совпадает с новыми 8 секундами в игре.",
+    ["A warlock's Shadow and Flame procs can pulse."]
+        = "Проки Shadow и Flame чернокнижника могут давать вспышку.",
+    ["Early resets too is now on by default."]
+        = "«И ранние сбросы» теперь включено по умолчанию.",
     ["Options no longer say experimental."]
         = "Параметры больше не помечены как экспериментальные.",
     ["The pulse no longer goes off again and again in a fight for a spell that's already ready."]

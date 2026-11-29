@@ -443,6 +443,10 @@ ns.LOCALES.deDE = {
         = "Klang bei Procs: Proc-Pulse können deinen Puls-Klang abspielen.",
     ["Stormstrike's cooldown matches the game's new 8 seconds."]
         = "Die Abklingzeit von Stormstrike passt jetzt zu den neuen 8 Sekunden des Spiels.",
+    ["A warlock's Shadow and Flame procs can pulse."]
+        = "Die Procs Shadow und Flame eines Hexenmeisters können pulsieren.",
+    ["Early resets too is now on by default."]
+        = "Auch frühe Resets ist jetzt standardmäßig an.",
     ["Options no longer say experimental."]
         = "Optionen sind nicht mehr als experimentell markiert.",
     ["The pulse no longer goes off again and again in a fight for a spell that's already ready."]

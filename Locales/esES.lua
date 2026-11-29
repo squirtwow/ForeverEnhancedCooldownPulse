@@ -422,6 +422,10 @@ ns.LOCALES.esES = {
         = "Sonido de procs: los avisos de procs pueden reproducir tu sonido de aviso.",
     ["Stormstrike's cooldown matches the game's new 8 seconds."]
         = "El tiempo de reutilización de Stormstrike coincide con los nuevos 8 segundos del juego.",
+    ["A warlock's Shadow and Flame procs can pulse."]
+        = "Los procs Shadow y Flame del brujo pueden dar aviso.",
+    ["Early resets too is now on by default."]
+        = "También reinicios ahora viene activado.",
     ["Options no longer say experimental."]
         = "Las opciones ya no dicen experimental.",
     ["The pulse no longer goes off again and again in a fight for a spell that's already ready."]
