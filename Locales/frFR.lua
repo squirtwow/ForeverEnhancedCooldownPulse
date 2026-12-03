@@ -421,6 +421,8 @@ ns.LOCALES.frFR = {
         = "Son des procs : les pulsations des procs peuvent jouer votre son de pulsation.",
     ["Stormstrike's cooldown matches the game's new 8 seconds."]
         = "Le temps de recharge de Stormstrike suit les nouvelles 8 secondes du jeu.",
+    ["No more pulses for every spell after an interrupt."]
+        = "Plus de pulsation pour chaque sort après une interruption.",
     ["A warlock's Shadow and Flame procs can pulse."]
         = "Les procs Shadow et Flame du démoniste peuvent pulser.",
     ["Early resets too is now on by default."]

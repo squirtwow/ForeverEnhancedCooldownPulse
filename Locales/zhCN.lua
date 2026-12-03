@@ -369,6 +369,8 @@ ns.LOCALES.zhCN = {
         = "触发效果播放声音：触发效果提示可以播放你的提示音。",
     ["Stormstrike's cooldown matches the game's new 8 seconds."]
         = "Stormstrike 的冷却时间已与游戏新的 8 秒一致。",
+    ["No more pulses for every spell after an interrupt."]
+        = "被打断后不再为每个法术都提示。",
     ["A warlock's Shadow and Flame procs can pulse."]
         = "术士的 Shadow 和 Flame 触发效果可以提示。",
     ["Early resets too is now on by default."]

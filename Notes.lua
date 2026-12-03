@@ -14,6 +14,14 @@ local T, L = ns.Theme, ns.L
 -- needs its line in every file in Locales (Tools/TestLocale.mjs checks).
 ns.NOTES = {
     {
+        version = "1.0.15",
+        sections = {
+            { "Fixed", {
+                "No more pulses for every spell after an interrupt.",
+            } },
+        },
+    },
+    {
         version = "1.0.14",
         sections = {
             { "Added", {

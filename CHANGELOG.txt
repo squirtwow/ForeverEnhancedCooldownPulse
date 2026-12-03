@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.15
+
+### Fixed
+- No more pulses for every spell after an interrupt.
+
 ## 1.0.14
 
 ### Added

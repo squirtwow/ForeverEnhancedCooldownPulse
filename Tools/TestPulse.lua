@@ -328,6 +328,24 @@ do
     H.Done(bash)
     Equal(P:Showing(), "Bash", "done a minute after it showed: it pulses")
     Finish(P)
+    -- Your cast kicked (Fate): the school's lockout reads as a cooldown on
+    -- every spell of it. One that starts just after the interrupt passes
+    -- without a pulse; the next real cooldown pulses again.
+    Equal(tostring(S[P.driver].events.UNIT_SPELLCAST_INTERRUPTED), "player", "an interrupted cast of yours is heard")
+    H.clock = H.clock + 5
+    Fire("UNIT_SPELLCAST_INTERRUPTED", "player")
+    bash:Hide()
+    bash:Show()
+    H.clock = H.clock + 4
+    H.Done(bash)
+    Equal(tostring(P:Showing()), "nil", "a lockout from a kick ending: no pulse")
+    H.clock = H.clock + 5
+    bash:Hide()
+    bash:Show()
+    H.clock = H.clock + 60
+    H.Done(bash)
+    Equal(P:Showing(), "Bash", "a real cooldown after the lockout: it pulses")
+    Finish(P)
     -- Early resets too: a cooldown counting that a talent brings back early
     -- (the game hands a zero duration and the watcher stops) pulses then.
     -- On by default (since 29 Nov 2026); never for one only just started,

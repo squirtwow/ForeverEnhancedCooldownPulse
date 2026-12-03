@@ -406,6 +406,8 @@ ns.LOCALES.ptBR = {
         = "Som nos procs: os pulsos de procs podem tocar o seu som de pulso.",
     ["Stormstrike's cooldown matches the game's new 8 seconds."]
         = "A recarga de Stormstrike agora segue os novos 8 segundos do jogo.",
+    ["No more pulses for every spell after an interrupt."]
+        = "Chega de pulsos de todos os feitiços após uma interrupção.",
     ["A warlock's Shadow and Flame procs can pulse."]
         = "Os procs Shadow e Flame do bruxo podem pulsar.",
     ["Early resets too is now on by default."]
