@@ -151,6 +151,9 @@ ns.LOCALES.ptBR = {
     ["tick the ones you want to pulse, then pick Quick or Long for each"]
         = "marque as que devem pulsar e escolha Rápido ou Longo para cada uma",
     ["Untick to leave %s out."] = "Desmarque para deixar %s de fora.",
+    ["%s pulses only while a pet that knows it is out. Untick to leave it out."] = "%s só pulsa enquanto um ajudante que o conhece estiver presente. Desmarque para deixá-lo de fora.",
+    ["Pet"] = "Ajudante",
+    ["pet not out"] = "sem ajudante",
     ["Tick to pulse when %s is ready."] = "Marque para pulsar quando a recarga de %s terminar.",
     ["Tick to pulse when %s lands."] = "Marque para pulsar assim que %s surgir.",
     ["Procs play their sound only with Sound on procs ticked."] = "Sem Som nos procs, os procs ficam mudos.",

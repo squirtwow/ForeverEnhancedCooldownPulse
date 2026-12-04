@@ -188,6 +188,9 @@ ns.LOCALES.deDE = {
     ["tick the ones you want to pulse, then pick Quick or Long for each"]
         = "hake an, was pulsieren soll, und wähle dann jeweils Kurz oder Lang",
     ["Untick to leave %s out."] = "Haken entfernen, um %s auszulassen.",
+    ["%s pulses only while a pet that knows it is out. Untick to leave it out."] = "%s pulsiert nur, solange ein Begleiter draußen ist, der es beherrscht. Haken entfernen, um es auszulassen.",
+    ["Pet"] = "Begleiter",
+    ["pet not out"] = "kein Begleiter",
     ["Tick to pulse when %s is ready."] = "Anhaken, damit %s pulsiert, sobald bereit.",
     ["Tick to pulse when %s lands."] = "Anhaken, damit %s beim Auslösen pulsiert.",
     ["Procs play their sound only with Sound on procs ticked."] = "Procs klingen nur mit Klang bei Procs.",

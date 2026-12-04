@@ -152,6 +152,9 @@ ns.LOCALES.ruRU = {
     ["tick the ones you want to pulse, then pick Quick or Long for each"]
         = "отметьте нужное, затем выберите для каждого «Быстро» или «Долго»",
     ["Untick to leave %s out."] = "Снимите отметку, чтобы убрать «%s».",
+    ["%s pulses only while a pet that knows it is out. Untick to leave it out."] = "«%s» вспыхивает, только пока призван питомец, который это умеет. Снимите отметку, чтобы убрать.",
+    ["Pet"] = "Питомец",
+    ["pet not out"] = "нет питомца",
     ["Tick to pulse when %s is ready."] = "Отметьте для вспышки по готовности: %s.",
     ["Tick to pulse when %s lands."] = "Отметьте для вспышки при срабатывании: %s.",
     ["Procs play their sound only with Sound on procs ticked."] = "Без отметки «Звук проков» проки молчат.",

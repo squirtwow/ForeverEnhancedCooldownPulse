@@ -166,6 +166,9 @@ ns.LOCALES.esES = {
     ["tick the ones you want to pulse, then pick Quick or Long for each"]
         = "marca los que quieras que avisen y elige Rápido o Largo para cada uno",
     ["Untick to leave %s out."] = "Desmarca para dejar fuera %s.",
+    ["%s pulses only while a pet that knows it is out. Untick to leave it out."] = "%s solo avisa mientras tengas fuera una mascota que lo conozca. Desmarca para dejarlo fuera.",
+    ["Pet"] = "Mascota",
+    ["pet not out"] = "sin mascota",
     ["Tick to pulse when %s is ready."] = "Marca para avisar cuando %s esté disponible.",
     ["Tick to pulse when %s lands."] = "Marca para avisar cuando se active %s.",
     ["Procs play their sound only with Sound on procs ticked."] = "Sin Sonido de procs, los procs no suenan.",

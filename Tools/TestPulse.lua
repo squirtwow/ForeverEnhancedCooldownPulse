@@ -2137,6 +2137,60 @@ do
     Equal(H.Problems(), "", "no errors from proc sounds")
 end
 
+-- Your pet's abilities (P:PetSpells, ns.PET_PULSE) ------------------------------------------------
+-- The same as Forever Enhanced Cooldown Manager's: a warlock with his
+-- felhunter out sees its Spell Lock and Devour Magic under Pet; ticked,
+-- Spell Lock is watched by the rank the felhunter knows. The imp out
+-- instead (UNIT_PET): Spell Lock stays listed to untick, saying the pet's
+-- not out, and isn't watched; the imp's Phase Shift shows. A hunter's pet's
+-- Dash is "pet:Dash"; a druid with the same spell known sees no Pet heading.
+
+do
+    local petKnows = {}
+    local function Logged(class)
+        H.Environment()
+        _G.Enum.SpellBookSpellBank.Pet = 1
+        _G.C_SpellBook.IsSpellKnown = function(id, bank) return bank == 1 and petKnows[id] == true end
+        H.character.class, H.character.classFile = class, class:upper()
+        local pns = H.Load(nil)
+        H.Tick(pns)
+        H.clock = H.clock + 5
+        pns.ShowWindow()
+        return pns, FECPFrame.pages.pulse
+    end
+    local function Pets(page)
+        local rows = Rows(page)
+        return rows:match("PET | (.-) | [A-Z]+ |") or rows:match("PET | (.*)$") or "none"
+    end
+
+    petKnows = { [19244] = true, [19647] = true, [19505] = true, [19731] = true }
+    local pns, ppage = Logged("Warlock")
+    Equal(Pets(ppage), "[ ] Devour Magic 8s Quick | [ ] Spell Lock 30s Quick", "felhunter out: its abilities with a cooldown, under Pet")
+    RowFor(ppage, "pet:Spell Lock").check:Click()
+    H.Tick(pns)
+    local _, watchers = pns.Pulse:Watchers()
+    local watch = watchers["pet:Spell Lock"]
+    Equal(tostring(pns.PulsePicks()["pet:Spell Lock"]) .. " " .. tostring(watch and watch.spellID), "true 19647",
+        "ticked: watched by the felhunter's rank 2")
+
+    petKnows = { [4511] = true }
+    Fire("UNIT_PET", "player")
+    H.Tick(pns)
+    ppage:Refresh()
+    _, watchers = pns.Pulse:Watchers()
+    Equal(Pets(ppage) .. " | " .. tostring(watchers["pet:Spell Lock"]), "[ ] Phase Shift 10s Quick | [x] Spell Lock pet not out Quick | nil",
+        "the imp out: Spell Lock stays to untick, not watched; Phase Shift shows")
+    Equal(Note(RowFor(ppage, "pet:Spell Lock").check), "Spell Lock pulses only while a pet that knows it is out. Untick to leave it out.",
+        "its hover says why")
+
+    petKnows = { [23099] = true }
+    local _, hpage = Logged("Hunter")
+    Equal(Pets(hpage) .. " " .. tostring(RowFor(hpage, "pet:Dash") ~= nil), "[ ] Dash 30s Quick true", "a hunter's pet's Dash")
+    local _, dpage = Logged("Druid")
+    Equal(Pets(dpage), "none", "a druid: no Pet heading")
+    Equal(H.Problems(), "", "no errors from pet abilities")
+end
+
 Equal(H.Problems(), "", "no errors")
 Equal(table.concat(H.misused, ", "), "", "no secret misused anywhere")
 io.write("Pulse checks passed: " .. H.checks .. " assertions.\n")

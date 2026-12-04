@@ -166,6 +166,9 @@ ns.LOCALES.frFR = {
     ["tick the ones you want to pulse, then pick Quick or Long for each"]
         = "cochez ceux à signaler, puis choisissez Rapide ou Longue",
     ["Untick to leave %s out."] = "Décochez pour ne plus signaler %s.",
+    ["%s pulses only while a pet that knows it is out. Untick to leave it out."] = "%s n'est signalé que si un familier qui le connaît est présent. Décochez pour ne plus le signaler.",
+    ["Pet"] = "Familier",
+    ["pet not out"] = "familier absent",
     ["Tick to pulse when %s is ready."] = "Cochez pour être averti quand %s est disponible.",
     ["Tick to pulse when %s lands."] = "Cochez pour être averti quand %s se déclenche.",
     ["Procs play their sound only with Sound on procs ticked."] = "Les procs sont muets sans Son des procs.",

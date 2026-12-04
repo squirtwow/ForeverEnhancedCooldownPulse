@@ -374,6 +374,7 @@ local function BuildList(window, page, inner)
         row.check:SetHitRectInsets(-4, -(listWidth - 20 - SWITCH - 12), -(ROW - 16) / 2, -(ROW - 16) / 2)
         window:Hint(row.check, function()
             local name = row.name:GetText() or ""
+            if row.away then return L["%s pulses only while a pet that knows it is out. Untick to leave it out."]:format(name) end
             if row.check:GetChecked() then return L["Untick to leave %s out."]:format(name) end
             if row.proc then return L["Tick to pulse when %s lands."]:format(name) end
             return L["Tick to pulse when %s is ready."]:format(name)
@@ -421,7 +422,8 @@ local function BuildList(window, page, inner)
     end
 
     -- Headers and rows from the top, for the spells, the procs, then the items.
-    function page:FillList(spells, procs, items)
+    function page:FillList(spells, procs, items, pets)
+        pets = pets or {}
         local y, n = 0, 0
         local function Header(text)
             n = n + 1
@@ -432,7 +434,7 @@ local function BuildList(window, page, inner)
             row.header:SetText(ns.Upper(text))
             row.header:Show()
             for _, part in ipairs({ row.check, row.icon, row.name, row.long, row.style }) do part:Hide() end
-            row.key, row.item, row.proc = nil, nil, nil
+            row.key, row.item, row.proc, row.away = nil, nil, nil, nil
             row:Show()
             y = y + HEADER_ROW
         end
@@ -443,7 +445,7 @@ local function BuildList(window, page, inner)
             row:ClearAllPoints()
             row:SetPoint("TOPLEFT", 0, -y)
             row.header:Hide()
-            row.key, row.item, row.proc = entry.key, item, proc
+            row.key, row.item, row.proc, row.away = entry.key, item, proc, nil
             row.icon:SetTexture(entry.icon or 134400)
             row.name:SetText(entry.name)
             row.long:SetText(long)
@@ -455,6 +457,12 @@ local function BuildList(window, page, inner)
         end
         if #spells > 0 then Header(L["Spells"]) end
         for _, entry in ipairs(spells) do Entry(entry, Long(entry.base), false) end
+        -- A ticked one your pet out doesn't know waits for a pet that does.
+        if #pets > 0 then Header(L["Pet"]) end
+        for _, entry in ipairs(pets) do
+            Entry(entry, entry.out == false and L["pet not out"] or Long(entry.base), false)
+            page.rows[n].away = entry.out == false
+        end
         -- A proc has no cooldown to show: it pulses as it lands.
         if #procs > 0 then Header(L["Procs"]) end
         for _, entry in ipairs(procs) do Entry(entry, "", false, true) end
@@ -515,10 +523,10 @@ function ns.BuildPulsePage(window, page, width)
         self.volume:SetChecked(ns.Get("pulseMaster"))
         self.previewButton:SetLabel(L["Preview %s"]:format(Editing()))
 
-        local spells, items = P:Spells(), ns.Get("pulseItems") and P:Items() or {}
+        local spells, items, pets = P:Spells(), ns.Get("pulseItems") and P:Items() or {}, P:PetSpells()
         local procs = ns.Get("pulseProcs") and P:CanProcs() and P:Procs() or {}
         local count, ticked = 0, 0
-        for _, list in ipairs({ spells, items }) do
+        for _, list in ipairs({ spells, pets, items }) do
             for _, entry in ipairs(list) do
                 if entry.on then count = count + 1 end
             end
@@ -544,7 +552,7 @@ function ns.BuildPulsePage(window, page, width)
             said = L["Off. Tick the box below to start."]
         end
         self.status:SetText(said)
-        self:FillList(spells, procs, items)
+        self:FillList(spells, procs, items, pets)
 
         -- Where it shows, in words and on the small screen, to scale, as big
         -- as the style picked under Edit.
