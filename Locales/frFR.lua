@@ -426,6 +426,12 @@ ns.LOCALES.frFR = {
         = "Le temps de recharge de Stormstrike suit les nouvelles 8 secondes du jeu.",
     ["No more pulses for every spell after an interrupt."]
         = "Plus de pulsation pour chaque sort après une interruption.",
+    ["Pet abilities can pulse, like Spell Lock, Devour Magic and a hunter pet's Bite."]
+        = "Les techniques de familier peuvent pulser, comme Spell Lock, Devour Magic et Bite du familier d'un chasseur.",
+    ["Volley's new 30 second cooldown and Lightning Mastery's 2 minutes."]
+        = "Le nouveau temps de recharge de Volley (30 secondes) et de Lightning Mastery (2 minutes).",
+    ["Spell data updated for the latest druid and warrior talent changes."]
+        = "Données des sorts mises à jour pour les derniers changements de talents des druides et des guerriers.",
     ["A warlock's Shadow and Flame procs can pulse."]
         = "Les procs Shadow et Flame du démoniste peuvent pulser.",
     ["Early resets too is now on by default."]

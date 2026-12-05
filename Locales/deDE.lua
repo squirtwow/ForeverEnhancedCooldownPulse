@@ -448,6 +448,12 @@ ns.LOCALES.deDE = {
         = "Die Abklingzeit von Stormstrike passt jetzt zu den neuen 8 Sekunden des Spiels.",
     ["No more pulses for every spell after an interrupt."]
         = "Keine Pulse mehr für jeden Zauber nach einer Unterbrechung.",
+    ["Pet abilities can pulse, like Spell Lock, Devour Magic and a hunter pet's Bite."]
+        = "Begleiterfähigkeiten können pulsieren, etwa Spell Lock, Devour Magic und Bite eines Jägertiers.",
+    ["Volley's new 30 second cooldown and Lightning Mastery's 2 minutes."]
+        = "Die neue Abklingzeit von Volley (30 Sekunden) und Lightning Mastery (2 Minuten).",
+    ["Spell data updated for the latest druid and warrior talent changes."]
+        = "Zauberdaten für die neuesten Talentänderungen bei Druiden und Kriegern aktualisiert.",
     ["A warlock's Shadow and Flame procs can pulse."]
         = "Die Procs Shadow und Flame eines Hexenmeisters können pulsieren.",
     ["Early resets too is now on by default."]

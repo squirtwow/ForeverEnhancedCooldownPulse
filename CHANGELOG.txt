@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.16
+
+### Added
+- Pet abilities can pulse, like Spell Lock, Devour Magic and a hunter pet's Bite.
+
+### Fixed
+- Volley's new 30 second cooldown and Lightning Mastery's 2 minutes.
+- Spell data updated for the latest druid and warrior talent changes.
+
 ## 1.0.15
 
 ### Fixed

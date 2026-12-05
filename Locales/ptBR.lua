@@ -411,6 +411,12 @@ ns.LOCALES.ptBR = {
         = "A recarga de Stormstrike agora segue os novos 8 segundos do jogo.",
     ["No more pulses for every spell after an interrupt."]
         = "Chega de pulsos de todos os feitiços após uma interrupção.",
+    ["Pet abilities can pulse, like Spell Lock, Devour Magic and a hunter pet's Bite."]
+        = "Habilidades de ajudante podem pulsar, como Spell Lock, Devour Magic e Bite do ajudante de um caçador.",
+    ["Volley's new 30 second cooldown and Lightning Mastery's 2 minutes."]
+        = "A nova recarga de Volley (30 segundos) e de Lightning Mastery (2 minutos).",
+    ["Spell data updated for the latest druid and warrior talent changes."]
+        = "Dados de feitiços atualizados para as últimas mudanças de talentos de druida e guerreiro.",
     ["A warlock's Shadow and Flame procs can pulse."]
         = "Os procs Shadow e Flame do bruxo podem pulsar.",
     ["Early resets too is now on by default."]

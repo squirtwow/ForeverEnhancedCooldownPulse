@@ -413,6 +413,12 @@ ns.LOCALES.ruRU = {
         = "Время восстановления Stormstrike теперь совпадает с новыми 8 секундами в игре.",
     ["No more pulses for every spell after an interrupt."]
         = "Больше нет пульсации всех заклинаний после прерывания.",
+    ["Pet abilities can pulse, like Spell Lock, Devour Magic and a hunter pet's Bite."]
+        = "Способности питомца могут пульсировать, например Spell Lock, Devour Magic и Bite питомца охотника.",
+    ["Volley's new 30 second cooldown and Lightning Mastery's 2 minutes."]
+        = "Новое время восстановления Volley (30 секунд) и Lightning Mastery (2 минуты).",
+    ["Spell data updated for the latest druid and warrior talent changes."]
+        = "Данные заклинаний обновлены под последние изменения талантов друидов и воинов.",
     ["A warlock's Shadow and Flame procs can pulse."]
         = "Проки Shadow и Flame чернокнижника могут давать вспышку.",
     ["Early resets too is now on by default."]

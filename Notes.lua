@@ -14,6 +14,18 @@ local T, L = ns.Theme, ns.L
 -- needs its line in every file in Locales (Tools/TestLocale.mjs checks).
 ns.NOTES = {
     {
+        version = "1.0.16",
+        sections = {
+            { "Added", {
+                "Pet abilities can pulse, like Spell Lock, Devour Magic and a hunter pet's Bite.",
+            } },
+            { "Fixed", {
+                "Volley's new 30 second cooldown and Lightning Mastery's 2 minutes.",
+                "Spell data updated for the latest druid and warrior talent changes.",
+            } },
+        },
+    },
+    {
         version = "1.0.15",
         sections = {
             { "Fixed", {

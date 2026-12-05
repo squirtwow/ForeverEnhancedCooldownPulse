@@ -374,6 +374,12 @@ ns.LOCALES.zhCN = {
         = "Stormstrike 的冷却时间已与游戏新的 8 秒一致。",
     ["No more pulses for every spell after an interrupt."]
         = "被打断后不再为每个法术都提示。",
+    ["Pet abilities can pulse, like Spell Lock, Devour Magic and a hunter pet's Bite."]
+        = "宠物技能也可以提示，例如 Spell Lock、Devour Magic 和猎人宠物的 Bite。",
+    ["Volley's new 30 second cooldown and Lightning Mastery's 2 minutes."]
+        = "Volley 新的 30 秒冷却和 Lightning Mastery 的 2 分钟冷却。",
+    ["Spell data updated for the latest druid and warrior talent changes."]
+        = "法术数据已根据德鲁伊和战士最新的天赋改动更新。",
     ["A warlock's Shadow and Flame procs can pulse."]
         = "术士的 Shadow 和 Flame 触发效果可以提示。",
     ["Early resets too is now on by default."]

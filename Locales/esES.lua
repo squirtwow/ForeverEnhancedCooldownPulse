@@ -427,6 +427,12 @@ ns.LOCALES.esES = {
         = "El tiempo de reutilización de Stormstrike coincide con los nuevos 8 segundos del juego.",
     ["No more pulses for every spell after an interrupt."]
         = "Ya no hay pulsos de todos los hechizos tras una interrupción.",
+    ["Pet abilities can pulse, like Spell Lock, Devour Magic and a hunter pet's Bite."]
+        = "Las habilidades de mascota pueden pulsar, como Spell Lock, Devour Magic y Bite de la mascota de un cazador.",
+    ["Volley's new 30 second cooldown and Lightning Mastery's 2 minutes."]
+        = "El nuevo tiempo de reutilización de Volley (30 segundos) y de Lightning Mastery (2 minutos).",
+    ["Spell data updated for the latest druid and warrior talent changes."]
+        = "Datos de hechizos actualizados para los últimos cambios de talentos de druida y guerrero.",
     ["A warlock's Shadow and Flame procs can pulse."]
         = "Los procs Shadow y Flame del brujo pueden dar aviso.",
     ["Early resets too is now on by default."]

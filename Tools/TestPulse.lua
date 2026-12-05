@@ -1106,11 +1106,11 @@ do
     end
     local ns, profiles = Login({ { name = "Lightning Mastery", spellID = 16166, iconID = 1 } }, "Elemental Mastery")
     Equal(Row(ns, "Lightning Mastery") .. " | " .. Keys(profiles.Mine.pulsePick) .. " | " .. Keys(profiles.Mine.pulseStyle) .. " | " .. Keys(profiles.Other.pulsePick),
-        "true 180 long true | Barkskin=true,Lightning Mastery=true | Lightning Mastery=long | Lightning Mastery=true",
+        "true 120 long true | Barkskin=true,Lightning Mastery=true | Lightning Mastery=long | Lightning Mastery=true",
         "saved by the old name, the game on the new: every profile's tick and Long go along")
     ns, profiles = Login({ { name = "Elemental Mastery", spellID = 16166, iconID = 1 } }, "Lightning Mastery")
     Equal(Row(ns, "Elemental Mastery") .. " | " .. Keys(profiles.Mine.pulsePick) .. " | " .. Keys(profiles.Other.pulsePick),
-        "true 180 long true | Barkskin=true,Elemental Mastery=true | Elemental Mastery=true", "saved by the new name, the game on the old")
+        "true 120 long true | Barkskin=true,Elemental Mastery=true | Elemental Mastery=true", "saved by the new name, the game on the old")
     ns = Login({ { name = "Totemic Call", spellID = 437009, iconID = 1 } }, "Totemic Projection")
     Equal(Row(ns, "Totemic Call"), "true 30 long true", "the same ID under the new name")
     ns = Login({ { name = "Totemic Projection", spellID = 437009, iconID = 1 } }, "Totemic Call")
